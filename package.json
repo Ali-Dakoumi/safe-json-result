@@ -1,0 +1,29 @@
+{
+  "name": "safe-json-result",
+  "version": "0.1.0",
+  "description": "Non-throwing JSON parsing and browser storage helpers",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "LICENSE",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "npm test && node --check src/index.js && npm pack --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ali-Dakoumi/safe-json-result.git"
+  },
+  "license": "MIT"
+}
