@@ -4,9 +4,13 @@ Parse JSON and read/write JSON values through a Storage-compatible object withou
 
 ## Install
 
+This package is currently available from GitHub and has not been published to npm yet:
+
 ```sh
-npm install safe-json-result
+npm install github:Ali-Dakoumi/safe-json-result
 ```
+
+After an npm release, install it with `npm install safe-json-result`.
 
 ## Usage
 
